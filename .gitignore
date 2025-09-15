@@ -13,9 +13,6 @@ env/
 # VS Code settings
 .vscode/
 
-# SQLite database
-*.db
-
 # Environment variables
 .env
 
